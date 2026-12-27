@@ -3,7 +3,7 @@
 
 package:
   name: r-apatables
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aef8c47b4db111a40ebc22c5203f9495677cf60a45f7a19c28a3a5dcfd92986d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
